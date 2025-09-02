@@ -4,4 +4,4 @@
 - Estudiante 2: Diego Alejandro Molano Roa - 202123015
 - Estudiante 3: Juan Manuel Rodriguez Diaz - 202013372
 
-[Sección 1. (20%) Documentación del proceso de aprendizaje automático.](wiki/Seccion-1)
+[Sección 1. Documentación del proceso de aprendizaje automático.](wiki/Seccion-1)
