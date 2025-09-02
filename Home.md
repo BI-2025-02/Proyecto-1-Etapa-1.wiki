@@ -4,4 +4,8 @@
 - Estudiante 2: Diego Alejandro Molano Roa - 202123015
 - Estudiante 3: Juan Manuel Rodriguez Diaz - 202013372
 
-[Sección 1. Documentación del proceso de aprendizaje automático.](wiki/Seccion-1)
+[1. Documentación del proceso de aprendizaje automático.](wiki/Seccion-1)
+[2. Entendimiento y preparación de los datos.](wiki/Seccion-2)
+[3. Modelado y evaluación](wiki/Seccion-3)
+[4. Resultados](wiki/Seccion-4)
+[5. Trabajo en equipo](wiki/Seccion-5)
