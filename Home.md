@@ -23,8 +23,8 @@ Canva de aprendizaje automático:
 ## 5. Trabajo en equipo
 ### Roles
 * Líder de proyecto:
-- 1.
-- 2.
+> 1.
+> 2.
 * Líder de negocio:
 * Líder de datos:
 * Líder de analítica: 
