@@ -5,6 +5,7 @@
 - Estudiante 3: Juan Manuel Rodriguez Diaz - 202013372
 
 ## 1. Documentación del proceso de aprendizaje automático
+Canva de aprendizaje automático:
 
 ## 2. Entendimiento y preparación de los datos
 
@@ -20,3 +21,10 @@
 ### d. Video
 
 ## 5. Trabajo en equipo
+### Roles
+* Líder de proyecto:
+> Tareas:
+> 1.
+* Líder de negocio:
+* Líder de datos:
+* Líder de analítica: 
