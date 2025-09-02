@@ -24,6 +24,7 @@ Canva de aprendizaje automático:
 ### Roles
 * Líder de proyecto:
 > Tareas:
+
 > 1.
 > 2.
 * Líder de negocio:
