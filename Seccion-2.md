@@ -1,0 +1,1 @@
+# Sección 2. Entendimiento y preparación de datos
