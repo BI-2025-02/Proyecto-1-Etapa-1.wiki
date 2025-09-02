@@ -11,7 +11,7 @@ Canva de aprendizaje automático:
 
 ## 3. Modelado y evaluación
 
-## 4. Resultados
+## [4. Resultados](wiki/Seccion-4)
 ### a. Descripción de los resultados obtenidos
 
 ### b. Análisis de las palabras y estrategias recomendadas
@@ -28,5 +28,17 @@ Canva de aprendizaje automático:
 > 1.
 > 2.
 * Líder de negocio:
+> Tareas:
+
+> 1.
+> 2.
 * Líder de datos:
+> Tareas:
+
+> 1.
+> 2.
 * Líder de analítica: 
+> Tareas:
+
+> 1.
+> 2.
