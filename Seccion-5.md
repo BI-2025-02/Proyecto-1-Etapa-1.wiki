@@ -6,14 +6,14 @@
 1.
 2.
 ### Líder de negocio:
-####Tareas:
+#### Tareas:
 1.
 2.
 ### Líder de datos:
-####Tareas:
+#### Tareas:
 1.
 2.
 ### Líder de analítica: 
-####Tareas:
+#### Tareas:
 1.
 2.
