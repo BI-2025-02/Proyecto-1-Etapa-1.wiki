@@ -21,10 +21,12 @@ _En los países de la OCDE se tiende a pasar de los cursos obligatorios a los op
 
 _"Aprendizaje" y "educación" se consideran sinónimos de escolarización formal. Las organizaciones auxiliares, como las editoriales de educación, las juntas examinadoras y las organizaciones de formación de docentes, se consideran extensiones de los acuerdos establecidos por los gobiernos. Este marco de comprensión se ha vuelto cada vez más inadecuado._
 
-Se puede observar en los ejemplos que se tienen amplios rangos de longitud de los datos. Esto se observa mejor en la siguiente gráfica, con el mínimo de caractéres 303, el máximo 1492 y en promedio 683 caractéres.
+
+Se puede observar en los ejemplos que se tienen amplios rangos de longitud de los datos. Esto se observa mejor en la siguiente gráfica de distrbución de longitudes, con el mínimo de caractéres 303, el máximo 1492 y en promedio 683 caractéres.
 
 <img width="466" height="315" alt="image" src="https://github.com/user-attachments/assets/874e2fd3-ae60-428a-95df-d1a00401f901" />
 
+Analizando a 
 
 ## Preparación
 
