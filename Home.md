@@ -171,7 +171,7 @@ Aunque las tres técnicas coinciden en gran medida en los términos principales,
 
 ### Datos de prueba
 
-Los datos se pueden visualizar en el predicciones_validaciones.xlsx
+Los datos se pueden visualizar en el [predicciones_validaciones.xlsx](https://github.com/BI-2025-02/Proyecto-1-Etapa-1/blob/main/predicciones_validacion.xlsx)
 
 ### Video
 
