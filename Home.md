@@ -180,7 +180,7 @@ Los datos se pueden visualizar en [predicciones_validaciones.xlsx](https://githu
 
 ### Video
 
-El video se puede visualizar en el siguiente link: (link)
+El video se puede visualizar en el siguiente link: https://youtu.be/r04MacDVSsk
 
 ***
 ## 5. Trabajo en equipo
@@ -211,3 +211,5 @@ El video se puede visualizar en el siguiente link: (link)
 - Juan Manuel: 33.3
 
 Los tres integrantes demostraron entendimiento del problema y proactividad en el desarrollo de las soluciones.
+
+
