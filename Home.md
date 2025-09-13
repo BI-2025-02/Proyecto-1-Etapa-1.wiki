@@ -135,20 +135,39 @@ Teniendo en cuenta los resultados, se eligió **Regresión Logística** como mod
 
 - Clase 4: educacion, escuela, estudiante, educativo, docente, aprendizaje, escolar, alumno, profesor, ensenanza, maestro, habilidad, evaluacion, formación, superior
 
-### Naive Bayes
+#### Naive Bayes
 - Clase 1: pobreza, pobre, ingreso, hogar, nino, país, social, tasa, infantil, persona, tasa pobreza, pobreza infantil, crecimiento, vivir, reducir
 
 - Clase 3: salud, atencion, servicio, paciente, medico, mental, enfermedad, sanitario, país, atencion primario, salud mental, sistema, persona, primario, tratamiento
 
 - Clase 4: escuela, educacion, estudiante, docente, aprendizaje, educativo, escolar, alumno, sistema, evaluacion, nivel, ensenanza, programa, ocde, ano
 
-### Random Forest
+#### Random Forest
 Se presentaron problemas para procesar los features importantes por clase al no ser una función nativa del modelo. Estas son las features globales:
 
-pobreza, salud, escuela, educacion, estudiante, pobre, atencion, ingreso, educativo, aprendizaje, escolar ,paciente: 0.0118
-hogar, enfermedad, medico, docente, alumno, ensenanza, sanitario, hospital, maestro, tasa pobreza, servicio, tratamiento, atencion primario, profesor, formacion, mental, nino, pobreza infantil
+pobreza, salud, escuela, educacion, estudiante, pobre, atencion, ingreso, educativo, aprendizaje, escolar, paciente, hogar, enfermedad, medico, docente, alumno, ensenanza, sanitario, hospital, maestro, tasa pobreza, servicio, tratamiento, atencion primario, profesor, formacion, mental, nino, pobreza infantil
 
 ### Análisis de las palabras y estrategias recomendadas
+El análisis de atributos más influyentes en cada modelo confirma que las representaciones TF-IDF capturan términos clave coherentes con la semántica de cada ODS:
+
+- ODS 1 – Fin de la pobreza: predominan palabras ligadas a ingresos, vivienda y protección social.
+
+- ODS 3 – Salud y Bienestar: destacan términos de atención médica, enfermedades y servicios sanitarios.
+
+- ODS 4 – Educación de calidad: resaltan conceptos educativos como escuela, estudiante, docente y aprendizaje.
+
+Aunque las tres técnicas coinciden en gran medida en los términos principales, Logistic Regression y Naive Bayes ofrecen interpretaciones más claras por clase. En contraste, Random Forest entrega relevancia global de atributos, lo que dificulta asignar pesos específicos a cada categoría.
+
+#### Estrategias recomendadas
+
+- Interpretabilidad: privilegiar modelos lineales (Naive Bayes o Logistic Regression) para análisis de políticas públicas, dado que permiten explicar con transparencia qué conceptos impulsan cada clasificación.
+
+- Foco en ODS 1 (pobreza): implementar técnicas de balanceo de clases o enriquecimiento de datos, ya que esta categoría mostró mayor confusión con salud y educación.
+
+- Escalabilidad: aprovechar Random Forest como respaldo robusto en escenarios con más ruido o mayor complejidad de datos, complementando la explicabilidad con Logistic Regression.
+
+- Próximos pasos: explorar embeddings semánticos para captar relaciones más profundas entre términos y mejorar la detección de pobreza, la clase más desafiante.
+
 
 ### Datos de prueba
 
