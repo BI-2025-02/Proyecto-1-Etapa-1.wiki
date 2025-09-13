@@ -52,6 +52,7 @@ En esta fase se realizó un análisis exploratorio del dataset con el objetivo d
 - Se revisaron ejemplos de términos más frecuentes y se evaluaron correlaciones entre palabras y clases. Esto permitió confirmar que había palabras discriminantes que justificaban el uso de modelos de clasificación.
 
 ***
+***
 ## 3. Modelado y evaluación
 Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 
@@ -70,7 +71,6 @@ Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 - Sesgo inductivo útil: su estructura probabilística penaliza términos irrelevantes y potencia términos muy informativos por clase (palabras “marcadoras”), lo que suele estabilizar el rendimiento cuando hay varianza léxica.
 
 ### Random Forest 
-
 - Capta no linealidades e interacciones: a diferencia de los lineales, puede modelar combinaciones de términos (p. ej., co-ocurrencias de palabras) sin construir explícitamente n-gramas más altos, lo que abre la puerta a patrones no lineales en el lenguaje.
 
 - Robustez a ruido: el ensamble de árboles reduce varianza y es tolerante a rasgos irrelevantes. En corpus reales (sin limpieza perfecta), esa robustez es valiosa.
@@ -78,6 +78,11 @@ Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 - Importancias de variables: aunque en TF-IDF hay miles de features, las importancias permiten priorizar términos o depurar vocabulario, conectando con tareas de curaduría y explicabilidad de alto nivel.
 
 - Complementariedad: aporta una familia de sesgo inductivo distinta (no lineal) respecto a Naive Bayes y Logística. Esto reduce el riesgo de que todos fallen en los mismos casos.
+
+### Notebook del modelado
+Todo el proceso completo de entrenamiento, evaluación y comparación de los tres modelos está documentado en el siguiente notebook:  
+[Notebook con el proceso completo](https://github.com/BI-2025-02/Proyecto-1-Etapa-1/blob/main/P1_E1_V.Final.ipynb)
+
 
 ***
 ## 4. Resultados
