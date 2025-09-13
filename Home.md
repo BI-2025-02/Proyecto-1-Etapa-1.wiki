@@ -4,8 +4,10 @@
 - Estudiante 2: Diego Alejandro Molano Roa - 202123015
 - Estudiante 3: Juan Manuel Rodriguez Diaz - 202013372
 
+***
 ## 1. Documentación del proceso de aprendizaje automático
 
+***
 ## 2. Entendimiento y preparación de los datos
 
 En esta fase se realizó un análisis exploratorio del dataset con el objetivo de conocer su tamaño, estructura, distribución de clases y principales características de los textos, lo cual permitió orientar la preparación y posterior modelado.
@@ -44,7 +46,7 @@ En esta fase se realizó un análisis exploratorio del dataset con el objetivo d
 
 - Se revisaron ejemplos de términos más frecuentes y se evaluaron correlaciones entre palabras y clases. Esto permitió confirmar que había palabras discriminantes que justificaban el uso de modelos de clasificación.
 
-
+***
 ## 3. Modelado y evaluación
 Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 
@@ -72,6 +74,7 @@ Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 
 - Complementariedad: aporta una familia de sesgo inductivo distinta (no lineal) respecto a Naive Bayes y Logística. Esto reduce el riesgo de que todos fallen en los mismos casos.
 
+***
 ## 4. Resultados
 
 ### Descripción de los resultados Obtenidos
@@ -141,7 +144,16 @@ Teniendo en cuenta los anteriores resultados se elige Naive Bayes como modelo pr
 - Asegura que menos casos críticos queden invisibilizados, alineando el análisis con la misión social de la organización.
 
 ### Palabras identificadas
+#### Logistic Regression
+- Clase 1: pobreza, pobre, ingreso, hogar, social, privación, protección social, protección, transferencia, nino, tasa pobreza, pobreza infantil, empleo, crecimiento, umbral 
 
+- Clase 3: salud, atencion, medico, paciente, enfermedad, sanitario, mental, hospital, tratamiento, servicio, mortalidad, atención primario, alcohol, salud mental, medicamento 
+
+- Clase 4: educacion, escuela, estudiante, educativo, docente, aprendizaje, escolar, alumno, profesor, ensenanza, maestro, habilidad, evaluacion, formación, superior
+
+### Naive Bayes
+
+### Random Forest
 
 ### Análisis de las palabras y estrategias recomendadas
 
@@ -149,22 +161,31 @@ Teniendo en cuenta los anteriores resultados se elige Naive Bayes como modelo pr
 
 ### Video
 
+***
 ## 5. Trabajo en equipo
 
 ### Roles
-#### Líder de proyecto:
+#### Líder de proyecto: Daniela
 - Tareas:
-1.
-2.
-#### Líder de negocio:
+1. Distribuir labores y modelos (1 hora)
+2. Organizar timelines (1 hora)
+3. Confirmación de cumplimiento de objetivos (3 hora)
+#### Líder de negocio: Diego
 - Tareas:
-1.
-2.
-#### Líder de datos:
+1. Análisis de las implicaciones de negocio del modelado (2 horas)
+2.Creación de la presentación (4 horas)
+#### Líder de datos: Juan Manuel
 - Tareas:
-1.
-2.
-#### Líder de analítica: 
+1. Liderato del entendimiento y preparación de datos (4 horas)
+2. Generación de archivos excel y csv de resultados (2 horas)
+#### Líder de analítica: Daniela
 - Tareas:
-1.
-2.
+1. Validación de resultados (3 horas)
+2. Selección del modelo principal (2 horas)
+
+### División de puntos
+
+- Daniela: 
+- Diego: 
+- Juan Manuel: 
+Los tres integrantes demostraron entendimiento del problema y proactividad en el desarrollo de las soluciones.
