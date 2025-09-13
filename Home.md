@@ -171,7 +171,11 @@ Aunque las tres técnicas coinciden en gran medida en los términos principales,
 
 ### Datos de prueba
 
+Los datos se pueden visualizar en el predicciones_validaciones.xlsx
+
 ### Video
+
+El video se puede visualizar en el siguiente link: (link)
 
 ***
 ## 5. Trabajo en equipo
@@ -197,7 +201,8 @@ Aunque las tres técnicas coinciden en gran medida en los términos principales,
 
 ### División de puntos
 
-- Daniela: 
-- Diego: 
-- Juan Manuel: 
+- Daniela: 33.3
+- Diego: 33.3
+- Juan Manuel: 33.3
+
 Los tres integrantes demostraron entendimiento del problema y proactividad en el desarrollo de las soluciones.
