@@ -73,42 +73,71 @@ Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 
 ### Descripción de los resultados Obtenidos
 
-Entrenamos y comparamos tres modelos de clasificación de textos (Naive Bayes, Regresión Logística y Random Forest) sobre 2.424 documentos distribuidos en 3 clases. En el conjunto de prueba, Naive Bayes logró el mejor desempeño global, con Accuracy = 0.963 y F1-macro = 0.9614, mostrando además la mayor estabilidad en validación cruzada (F1-macro CV = 0.9710 ± 0.0040). Este comportamiento reduce errores críticos (falsos negativos) en la clase más difícil.
+**1. Naive Bayes**
 
-Resultados por modelo:
+- Accuracy: 0.965
 
-1. Naive Bayes 
+- F1-macro: 0.9631
 
-Accuracy: 0.963
-F1-macro: 0.9614
-F1 por ODS: 1 = 0.955, 3 = 0.956, 4 = 0.973
+- F1 por clase (ODS):
 
-Robustez en CV: 0.9710 ± 0.0040
+- ODS 1 = 0.955 (recall = 0.950)
 
-- Fortaleza: es el modelo más consistente en la clase ODS 1 (Fin de la pobreza), la más crítica y difícil de identificar. Esto significa menos falsos negativos, es decir, menos voces de comunidades vulnerables que se pierden en el análisis. 
+- ODS 3 = 0.959 (recall = 0.978)
 
-2. Regresión Logística
+- ODS 4 = 0.975 (recall = 0.961)
 
-Accuracy: 0.961
-F1-macro: 0.957
-F1 por ODS: 1 = 0.939, 3 = 0.958, 4 = 0.973
+**Fortaleza:** mejor desempeño en la clase crítica ODS 1, con recall más alto que los otros modelos.
 
-AUC (separabilidad): micro ≈ 0.9967–0.9973; macro ≈ 0.9971–0.9976
+**Limitación:** al ser lineal, tiene menor capacidad para capturar interacciones complejas que Random Forest.
 
-- Fortaleza: ofrece una gran capacidad de separación entre clases (AUC > 0.99) y una excelente explicabilidad de coeficientes, lo que facilita auditar qué palabras o expresiones llevan a clasificar una opinión en cada ODS.
-- Limitación: su desempeño en ODS 1 es más bajo, con recall menor, lo que significa un riesgo de omisión de casos vinculados a pobreza.
+**2. Random Forest**
 
-3. Random Forest
+- Accuracy: 0.965
 
-Accuracy: 0.959
-F1-macro: 0.9543
-F1 por ODS: 1 = 0.934, 3 = 0.956, 4 = 0.973
+- F1-macro: 0.9612
 
-- Fortaleza: como modelo de ensamble, es robusto y detecta relaciones no lineales entre términos. Puede capturar interacciones que otros modelos lineales no ven.
-- Limitación: presenta más falsos negativos en ODS 1, lo que implica que opiniones ciudadanas relevantes para la pobreza corren más riesgo de no ser detectadas.
+- F1 por clase (ODS):
 
+- ODS 1 = 0.944 (recall = 0.921)
 
+- ODS 3 = 0.962 (recall = 0.978)
 
+- ODS 4 = 0.978 (recall = 0.976)
+
+**Fortaleza:** robusto, captura relaciones no lineales y ofrece desempeño global muy cercano al de Naive Bayes.
+
+**Limitación:** su recall en ODS 1 es significativamente más bajo, generando más falsos negativos en la clase prioritaria.
+
+**3. Regresión Logística**
+
+- Accuracy: 0.963
+
+- F1-macro: 0.9586
+
+- F1 por clase (ODS):
+
+- ODS 1 = 0.939 (recall = 0.911)
+
+- ODS 3 = 0.961 (recall = 0.966)
+
+- ODS 4 = 0.976 (recall = 0.985)
+
+**Fortaleza:** excelente capacidad de separación entre clases (AUC > 0.99) y alta interpretabilidad.
+
+**Limitación:** el recall en ODS 1 es el más bajo de los tres modelos, aumentando el riesgo de omitir textos vinculados a pobreza.
+
+Teniendo en cuenta los anteriores resultados se elige Naive Bayes como modelo principal porque:
+
+- Minimiza falsos negativos en ODS 1 (Fin de la pobreza), la clase más relevante para la organización.
+
+- Mantiene un rendimiento global sobresaliente (Accuracy = 0.965, F1-macro = 0.9631), incluso por encima de Random Forest.
+
+- Es un modelo simple, estable y eficiente para clasificación de texto, lo que facilita su implementación y mantenimiento en entornos productivos.
+
+- Asegura que menos casos críticos queden invisibilizados, alineando el análisis con la misión social de la organización.
+
+### Palabras identificadas
 
 
 
