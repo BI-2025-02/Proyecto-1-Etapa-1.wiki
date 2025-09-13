@@ -143,6 +143,11 @@ Teniendo en cuenta los anteriores resultados se elige Naive Bayes como modelo pr
 ### Palabras identificadas
 
 
+### Análisis de las palabras y estrategias recomendadas
+
+### Datos de prueba
+
+### Video
 
 ## 5. Trabajo en equipo
 
