@@ -20,7 +20,7 @@ En esta fase se realizó un análisis exploratorio del dataset con el objetivo d
 
 - Se analizó la frecuencia de documentos por categoría.
 
-- Se observó un cierto desbalance entre clases, lo que motivó luego el uso de técnicas de ponderación/balanceo durante el modelado (por ejemplo, class_weight en Regresión Logística).
+- Se observó un cierto desbalance entre clases, lo que motivó luego el uso de técnicas de ponderación/balanceo durante el modelado (por ejemplo, class_weight="balanced" en los distintos modelos).
 
 ### 3. Limpieza y preprocesamiento básico
 
