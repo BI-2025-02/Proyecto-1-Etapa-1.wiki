@@ -4,13 +4,15 @@
 - Estudiante 2: Diego Alejandro Molano Roa - 202123015
 - Estudiante 3: Juan Manuel Rodriguez Diaz - 202013372
 
-## [1. Documentación del proceso de aprendizaje automático](wiki/Seccion-1)
+## 1. Documentación del proceso de aprendizaje automático
 
-## [2. Entendimiento y preparación de los datos](wiki/Seccion-2)
+## 2. Entendimiento y preparación de los datos
 
 En esta fase se realizó un análisis exploratorio del dataset con el objetivo de conocer su tamaño, estructura, distribución de clases y principales características de los textos, lo cual permitió orientar la preparación y posterior modelado.
 
 ### 1. Exploración inicial
+
+- Para este proyecto se utilizaron los datos [Datos_proyecto.xlsx](Datos_proyecto.xlsx) en la fase de entrenamiento y pruebas iniciales. Estos son un fragmento del dataset [OSDG Community Dataset](https://osdg.ai/news/New-release-of-OSDG-Community-dataset).
 
 - Se identificó que el dataset contenía 2.424 registros distribuidos en tres categorías (clases).
 
@@ -42,7 +44,8 @@ En esta fase se realizó un análisis exploratorio del dataset con el objetivo d
 
 - Se revisaron ejemplos de términos más frecuentes y se evaluaron correlaciones entre palabras y clases. Esto permitió confirmar que había palabras discriminantes que justificaban el uso de modelos de clasificación.
 
-## [3. Modelado y evaluación](wiki/Seccion-3)
+
+## 3. Modelado y evaluación
 Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 
 ### Logistic Regression
@@ -69,7 +72,7 @@ Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 
 - Complementariedad: aporta una familia de sesgo inductivo distinta (no lineal) respecto a Naive Bayes y Logística. Esto reduce el riesgo de que todos fallen en los mismos casos.
 
-## [4. Resultados](wiki/Seccion-4)
+## 4. Resultados
 
 ### Descripción de los resultados Obtenidos
 
@@ -141,4 +144,4 @@ Teniendo en cuenta los anteriores resultados se elige Naive Bayes como modelo pr
 
 
 
-## [5. Trabajo en equipo](Seccion-5)
+## 5. Trabajo en equipo
