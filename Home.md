@@ -7,6 +7,11 @@
 ***
 ## 1. Documentación del proceso de aprendizaje automático
 
+En esta sección desarrollamos el **Machine Learning Canvas** como guía estructurada del proyecto.  
+Este canvas permitió organizar de manera clara los elementos clave del ciclo de vida del modelo:
+[CanvasML v1.2.1.docx](https://github.com/user-attachments/files/22312220/CanvasML.v1.2.1.docx)
+
+
 ***
 ## 2. Entendimiento y preparación de los datos
 
