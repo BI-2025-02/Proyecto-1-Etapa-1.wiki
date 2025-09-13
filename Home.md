@@ -212,4 +212,13 @@ El video se puede visualizar en el siguiente link: https://youtu.be/r04MacDVSsk
 
 Los tres integrantes demostraron entendimiento del problema y proactividad en el desarrollo de las soluciones.
 
+### Uso de IA
+Durante el desarrollo del proyecto, la inteligencia artificial fue un recurso clave para aprender, explorar y resolver problemas técnicos de manera más ágil. En particular, la utilizamos en tres dimensiones:
 
+- Aprendizaje de frameworks y modelos: recurrimos a la IA como asistente para comprender el funcionamiento de librerías como scikit-learn y spaCy, así como para clarificar conceptos de modelos de clasificación (Naive Bayes, Regresión Logística y Random Forest). Esto nos permitió acelerar la curva de aprendizaje y aplicar buenas prácticas en la implementación.
+
+- Apoyo en la depuración de código (debugging): cuando aparecieron errores de sintaxis, conflictos con librerías o dificultades en la vectorización de textos, la IA nos ayudó a identificar las causas y proponer soluciones concretas. Este acompañamiento fue clave para mantener un flujo de trabajo continuo y evitar bloqueos prolongados.
+
+- Guía metodológica y estructuración: la IA fue útil para proponer esquemas de análisis de resultados, resúmenes comprensibles para audiencias no técnicas y recomendaciones de cómo comunicar los hallazgos desde una perspectiva de negocio.
+
+- Redacción de la wiki. Particularmente la sección de Uso de la IA
