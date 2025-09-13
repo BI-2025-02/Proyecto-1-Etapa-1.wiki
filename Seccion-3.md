@@ -1,1 +1,0 @@
-# Sección 3. Modelado y evaluación
