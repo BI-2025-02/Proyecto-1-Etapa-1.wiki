@@ -82,71 +82,50 @@ Para realizar el modelado y evaluación se escogieron los siguientes modelos:
 ***
 ## 4. Resultados
 
-### Descripción de los resultados Obtenidos
+### Descripción de los resultados obtenidos
 
 **1. Naive Bayes**
 
-- Accuracy: 0.965
+- Accuracy (test): 0.963  
+- F1-macro (test): 0.961  
+- Validación cruzada (5-fold): 0.961 ± 0.010  
 
-- F1-macro: 0.9631
+**Fortaleza:** modelo rápido y simple, con desempeño competitivo y buen balance entre clases.  
+**Limitación:** aunque alcanzó un F1 ligeramente superior en test, fue menos estable en validación cruzada y ofrece menor interpretabilidad que Logistic Regression.
 
-- F1 por clase (ODS):
-
-- ODS 1 = 0.955 (recall = 0.950)
-
-- ODS 3 = 0.959 (recall = 0.978)
-
-- ODS 4 = 0.975 (recall = 0.961)
-
-**Fortaleza:** mejor desempeño en la clase crítica ODS 1, con recall más alto que los otros modelos.
-
-**Limitación:** al ser lineal, tiene menor capacidad para capturar interacciones complejas que Random Forest.
+---
 
 **2. Random Forest**
 
-- Accuracy: 0.965
+- Accuracy (test): 0.959  
+- F1-macro (test): 0.954  
+- Validación cruzada (5-fold): 0.968 ± 0.008  
 
-- F1-macro: 0.9612
+**Fortaleza:** robusto frente a ruido y capaz de capturar interacciones no lineales entre términos.  
+**Limitación:** requiere más recursos de cómputo y en test quedó por debajo de Logistic Regression y Naive Bayes, especialmente en recall de la clase ODS 1 (pobreza).
 
-- F1 por clase (ODS):
-
-- ODS 1 = 0.944 (recall = 0.921)
-
-- ODS 3 = 0.962 (recall = 0.978)
-
-- ODS 4 = 0.978 (recall = 0.976)
-
-**Fortaleza:** robusto, captura relaciones no lineales y ofrece desempeño global muy cercano al de Naive Bayes.
-
-**Limitación:** su recall en ODS 1 es significativamente más bajo, generando más falsos negativos en la clase prioritaria.
+---
 
 **3. Regresión Logística**
 
-- Accuracy: 0.963
+- Accuracy (test): 0.961  
+- F1-macro (test): 0.957  
+- Validación cruzada (5-fold): 0.969 ± 0.009  
 
-- F1-macro: 0.9586
+**Fortaleza:** mostró la mejor estabilidad y generalización en validación cruzada, con AUC superiores a 0.99 y alta interpretabilidad de sus coeficientes.  
+**Limitación:** en test su F1-macro fue ligeramente inferior al de Naive Bayes, y el recall en ODS 1 fue el más bajo, aunque compensado por su consistencia en múltiples corridas.
 
-- F1 por clase (ODS):
+---
 
-- ODS 1 = 0.939 (recall = 0.911)
+### Modelo seleccionado
 
-- ODS 3 = 0.961 (recall = 0.966)
+Teniendo en cuenta los resultados, se eligió **Regresión Logística** como modelo principal porque:
 
-- ODS 4 = 0.976 (recall = 0.985)
+- Presenta la **mayor estabilidad en validación cruzada** (F1-macro = 0.969 ± 0.009), lo que confirma su capacidad de generalización.  
+- Es **interpretativo**, permitiendo analizar los coeficientes y entender qué términos son más relevantes en cada ODS.  
+- Su rendimiento global es competitivo en test y consistente entre folds, reduciendo la variabilidad que se observó en Naive Bayes.  
+- Aporta un buen equilibrio entre desempeño, eficiencia y explicabilidad, lo que lo hace más adecuado como modelo final para la clasificación de los ODS en los textos.  
 
-**Fortaleza:** excelente capacidad de separación entre clases (AUC > 0.99) y alta interpretabilidad.
-
-**Limitación:** el recall en ODS 1 es el más bajo de los tres modelos, aumentando el riesgo de omitir textos vinculados a pobreza.
-
-Teniendo en cuenta los anteriores resultados se elige Naive Bayes como modelo principal porque:
-
-- Minimiza falsos negativos en ODS 1 (Fin de la pobreza), la clase más relevante para la organización.
-
-- Mantiene un rendimiento global sobresaliente (Accuracy = 0.965, F1-macro = 0.9631), incluso por encima de Random Forest.
-
-- Es un modelo simple, estable y eficiente para clasificación de texto, lo que facilita su implementación y mantenimiento en entornos productivos.
-
-- Asegura que menos casos críticos queden invisibilizados, alineando el análisis con la misión social de la organización.
 
 ### Palabras identificadas
 #### Logistic Regression
